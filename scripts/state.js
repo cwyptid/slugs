@@ -4,7 +4,7 @@
 // ========================
 // DEBUG FLAGS
 const DEBUG_MODE = false;
-const DEBUG_CUTSCENE = true;
+const DEBUG_CUTSCENE = false;
 const DEBUG_ENDING = false;
 // ========================
 
