@@ -296,7 +296,7 @@ function setupScenes() {
   };
 
   scenes[114] = {
-    text: "But flowers don't care. They don't even know how pretty they are! They just... exist\n.",
+    text: "But flowers don't care. They don't even know how pretty they are! They just... exist.\n",
     image: assets.warm,
     keys: [],
     nextPages: [150], // Converge to ending
@@ -719,7 +719,7 @@ function setupScenes() {
     text: "This one's not doing great.\n[1] What's wrong with it?\n[2] Do you think it'll make it?",
     image: assets.rueful,
     keys: ["1", "2"],
-    nextPages: [510, 520, 530], // Branch 5A, 5B
+    nextPages: [510, 520], // Branch 5A, 5B
   };
 
   // ===== BRANCH 5A: "What's wrong?" =====
@@ -911,7 +911,7 @@ function setupScenes() {
   };
 
   scenes[621] = {
-    text: "I'm trying teach myself not everything has to be profound.",
+    text: "I'm trying to teach myself not everything has to be profound.",
     image: assets.warm,
     keys: [],
     nextPages: [625],
@@ -1045,7 +1045,7 @@ function setupScenes() {
 
   // ===== CONVERGE: Both branches lead here =====
   scenes[740] = {
-    text: "I promise I'll explain. Just... gotta to ease into it, you know?\n[1] Of course, no pressure.\n[2] Whenever you're ready.",
+    text: "I promise I'll explain. Just... gotta ease into it, you know?\n[1] Of course, no pressure.\n[2] Whenever you're ready.",
     image: assets.wistful,
     keys: ["1", "2"],
     nextPages: [750, 755], // Branch 7C, 7D
@@ -1174,28 +1174,21 @@ function setupScenes() {
   };
 
   scenes[1117] = {
-    text: "I wanted it for so long. Having that shell was just as rockin' as I had always dreamed.\n",
-    cutsceneSprite: assets.cutsceneCallback1,
-    keys: [],
-    nextPages: [1114],
-  };
-
-  scenes[1114] = {
-    text: "I was all like 'Man, being a snail rules! Slugs are totally missing out.'",
+    text: "I wanted it for so long. Having that shell was everything I'd ever dreamed.",
     cutsceneSprite: assets.cutsceneCallback1,
     keys: [],
     nextPages: [1118],
   };
 
   scenes[1118] = {
-    text: "To me, being a slug meant being born to lose.",
+    text: "It was mine, y'know? I picked it. I made it fit. Nobody handed it to me.",
     cutsceneSprite: assets.cutsceneCallback1,
     keys: [],
     nextPages: [1120],
   };
 
   scenes[1120] = {
-    text: "Or even worse, loseable.",
+    text: "For a good long while, that was the whole story.",
     cutsceneSprite: assets.cutsceneCallback1,
     keys: [],
     nextPages: [1101],
@@ -1209,7 +1202,7 @@ function setupScenes() {
   // };
 
   scenes[1101] = {
-    text: "But it turns out I just couldn't win either way.",
+    text: "Then everybody else got a say.",
     cutsceneSprite: assets.cutsceneCallback1,
     keys: [],
     nextPages: [],
@@ -1221,14 +1214,21 @@ function setupScenes() {
   // CUTSCENE 1-2: tony_callback_2 frames
 
   scenes[1115] = {
-    text: "After a while… it started to get heavy.",
+    text: "And, after a while… it started to get heavy.",
+    cutsceneSprite: assets.cutsceneCallback2,
+    keys: [],
+    nextPages: [1121],
+  };
+
+  scenes[1121] = {
+    text: "Seemed like everybody had a rule for how a real snail oughta carry his shell.",
     cutsceneSprite: assets.cutsceneCallback2,
     keys: [],
     nextPages: [1116],
   };
 
   scenes[1116] = {
-    text: "And being a snail became pretty bogus too.",
+    text: "Somewhere in there it quit being my own. It was just something I had to get right.\n",
     cutsceneSprite: assets.cutsceneCallback2,
     keys: [],
     nextPages: [1102],
@@ -1250,7 +1250,35 @@ function setupScenes() {
   };
 
   scenes[1111] = {
-    text: "It didn't fit around me as easy anymore. I had to cast parts of who I was away just to stay inside.\n",
+    text: "It didn't fit around me anymore. I had to cast parts of who I was away just to stay inside.\n",
+    cutsceneSprite: assets.cutsceneCallback2,
+    keys: [],
+    nextPages: [1122],
+  };
+
+  scenes[1122] = {
+    text: "And right about then, somebody I trusted looked at me and said it out loud.",
+    cutsceneSprite: assets.cutsceneCallback2,
+    keys: [],
+    nextPages: [1123],
+  };
+
+  scenes[1123] = {
+    text: "'You're a slug in a shell. You really thought you could be a snail?'",
+    cutsceneSprite: assets.cutsceneCallback2,
+    keys: [],
+    nextPages: [1124],
+  };
+
+  scenes[1124] = {
+    text: "I felt like the biggest fool alive.",
+    cutsceneSprite: assets.cutsceneCallback2,
+    keys: [],
+    nextPages: [1125],
+  };
+
+  scenes[1125] = {
+    text: "For thinking I could choose who I was in the world.",
     cutsceneSprite: assets.cutsceneCallback2,
     keys: [],
     nextPages: [],
@@ -1302,6 +1330,27 @@ function setupScenes() {
     text: "Thought about throwing it off a bridge honestly.",
     cutsceneSprite: assets.cutsceneEarsAfter,
     keys: [],
+    nextPages: [1203],
+  };
+
+  scenes[1203] = {
+    text: "Every time I looked at it, it was like everything I wanted was sitting right there, and I couldn't have it.\n",
+    cutsceneSprite: assets.cutsceneEarsAfter,
+    keys: [],
+    nextPages: [1204],
+  };
+
+  scenes[1204] = {
+    text: "And with folks still treating me like a snail, I felt like I was making idiots out of everybody.\n",
+    cutsceneSprite: assets.cutsceneEarsAfter,
+    keys: [],
+    nextPages: [1205],
+  };
+
+  scenes[1205] = {
+    text: "I had to get away from it.",
+    cutsceneSprite: assets.cutsceneEarsAfter,
+    keys: [],
     nextPages: [],
     isEndingScene: true,
     endsToVNBrief: true,
@@ -1314,27 +1363,34 @@ function setupScenes() {
     text: "Basically, I ran.",
     image: assets.shy,
     keys: [],
-    nextPages: [1351],
-  };
-
-  scenes[1351] = {
-    text: "I needed to be myself again, but I didn't even remember how.",
-    image: assets.assured,
-    keys: [],
     nextPages: [1356],
   };
 
   scenes[1356] = {
-    text: "So I moved someplace nobody knew me.",
+    text: "More like I gave up, really.",
+    image: assets.rueful,
+    keys: [],
+    nextPages: [1351],
+  };
+
+  scenes[1351] = {
+    text: "I just wanted to do the right thing. For once.",
     image: assets.wistful,
+    keys: [],
+    nextPages: [1358],
+  };
+
+  scenes[1358] = {
+    text: "And I tried, y'know? I gave being a slug everything I had.",
+    image: assets.assured,
     keys: [],
     nextPages: [1352],
   };
 
   scenes[1352] = {
-    text: "Can't say it helped. But that's what I thought was best for me at the time.\n[1] I get it.\n[2] Some things just don't turn out right.",
+    text: "Nobody can say I didn't.",
     image: assets.rueful,
-    keys: ["1", "2"],
+    keys: [],
     nextPages: [1353, 1353],
   };
 
@@ -1358,7 +1414,7 @@ function setupScenes() {
   };
 
   scenes[1355] = {
-    text: "But it wasn't that same, suffocating shell anymore!",
+    text: "But it wasn't that same, suffocating shell I remembered.",
     cutsceneSprite: assets.cutsceneReturningShell,
     keys: [],
     nextPages: [1403],
@@ -1398,7 +1454,7 @@ function setupScenes() {
   };
 
   scenes[1502] = {
-    text: "But it was still part of me in a way. And it was just... beautiful.\n[1] What happened to it?\n[2] What'd you do then?",
+    text: "But it was still part of me. And it was just... beautiful.\n[1] What happened to it?\n[2] What'd you do then?",
     cutsceneSprite: assets.cutsceneKneelingShell,
     keys: ["1", "2"],
     nextPages: [1503, 1503],
@@ -1413,7 +1469,7 @@ function setupScenes() {
   };
 
   scenes[1504] = {
-    text: "I was so tired of being mad at it. I was mad at myself for being mad at it.",
+    text: "I was so tired of hating it. Hating myself for wanting it.",
     cutsceneSprite: assets.cutsceneKneelingShell,
     keys: [],
     nextPages: [1407],
@@ -1458,35 +1514,35 @@ function setupScenes() {
   // ===== CUTSCENE 8 =====
 
   scenes[1600] = {
-    text: "I almost FLIPPED at first. I didn't have my shell on! Old habits, y'know?",
+    text: "It seemed like forever since I'd felt rain. I'd been gone so long.",
     cutsceneSprite: assets.cutsceneKneelingRain,
     keys: [],
     nextPages: [1601],
   };
 
   scenes[1601] = {
-    text: "It seemed like forever since I'd felt rain. The shell had always kept me dry.",
+    text: "But it felt… nice. Really, really nice.",
     cutsceneSprite: assets.cutsceneKneelingRain,
     keys: [],
     nextPages: [1602],
   };
 
   scenes[1602] = {
-    text: "But it felt… nice. Really, really nice.",
+    text: "That's when I realized all that running off, all that trying to forget…",
     cutsceneSprite: assets.cutsceneKneelingRain,
     keys: [],
     nextPages: [1603],
   };
 
   scenes[1603] = {
-    text: "That's when I realized that while the shell served me for so long…",
+    text: "I'd been tossing out all the good parts right along with the bad.",
     cutsceneSprite: assets.cutsceneKneelingRain,
     keys: [],
     nextPages: [1604],
   };
 
   scenes[1604] = {
-    text: "It also kept me from feeling anything at all.",
+    text: "Pretty sure I threw myself out with 'em.",
     cutsceneSprite: assets.cutsceneKneelingRain,
     keys: [],
     nextPages: [],
@@ -1498,48 +1554,48 @@ function setupScenes() {
   // ===== CUTSCENE 9 =====
 
   scenes[1605] = {
-    text: "See, these plants are exposed! Out in the open.",
+    text: "I didn't know if I was allowed to want any of it back.",
     cutsceneSprite: assets.cutsceneRainfall,
     keys: [],
     nextPages: [1606],
   };
 
   scenes[1606] = {
-    text: "Birds could nab 'em, they could get trampled on, anything can happen really.",
+    text: "So I left my shell right where it was, and planted something next to it.",
     cutsceneSprite: assets.cutsceneRainfall,
     keys: [],
     nextPages: [1607],
   };
 
   scenes[1607] = {
-    text: "But them being out in the open like this? That's the only way they're gonna grow.",
+    text: "Something I'd have to come back and water.",
     cutsceneSprite: assets.cutsceneRainfall,
     keys: [],
     nextPages: [1608],
   };
 
   scenes[1608] = {
-    text: "Getting their rain, sunshine, all of it.",
-    cutsceneSprite: assets.cutsceneRainfall,
-    keys: [],
-    nextPages: [1609],
-  };
-
-  scenes[1609] = {
-    text: "I wanted to understand what these plants needed that day, so that's when I started learning.\n",
-    cutsceneSprite: assets.cutsceneRainfall,
-    keys: [],
-    nextPages: [1610],
-  };
-
-  scenes[1610] = {
-    text: "About soil, light, water, growth. What it takes to live.",
+    text: "Then I planted something else. And something else.",
     cutsceneSprite: assets.cutsceneRainfall,
     keys: [],
     nextPages: [1611],
   };
 
   scenes[1611] = {
+    text: "And I've been coming back ever since.",
+    cutsceneSprite: assets.cutsceneRainfall,
+    keys: [],
+    nextPages: [1612],
+  };
+
+  scenes[1612] = {
+    text: "Learning about soil, light, water, growth. What it takes to live.",
+    cutsceneSprite: assets.cutsceneRainfall,
+    keys: [],
+    nextPages: [1613],
+  };
+
+  scenes[1613] = {
     text: "Because then, maybe I could find my answer, too.",
     cutsceneSprite: assets.cutsceneRainfall,
     keys: [],
@@ -1574,39 +1630,95 @@ function setupScenes() {
   };
 
   scenes[2002] = {
-    text: "Haha, you're right!",
+    text: "True that.",
     image: assets.happyRain,
     keys: [],
     nextPages: [2003],
   };
 
   scenes[2003] = {
-    text: "Either way, it was great catching up with you, [PLAYER_NAME].",
+    text: "Either way, it was great catching up with you, [PLAYER_NAME].\n[1] It's right over there, you know.\n[2] You always looked so happy in it.",
     image: assets.warmRain,
-    keys: [],
-    nextPages: [2005],
+    keys: ["1", "2"],
+    nextPages: [2030, 2031],
   };
 
-  scenes[2005] = {
-    text: "You know…",
-    image: assets.contemplativeRain,
+  scenes[2030] = {
+    text: "Yeah. I know.",
+    image: assets.assuredRain,
     keys: [],
-    nextPages: [2006],
+    nextPages: [2033],
   };
 
-  scenes[2006] = {
-    text: "I was real happy when I was a snail. For a long time.",
-    image: assets.wistfulRain,
+  scenes[2031] = {
+    text: "...You remember that?",
+    image: assets.shyRain,
     keys: [],
-    nextPages: [2007],
+    nextPages: [2032],
   };
 
-  scenes[2007] = {
-    text: "If things were different, maybe I would've never taken the shell off. Maybe it never would've gotten heavy.\n",
+  scenes[2032] = {
+    text: "Man. I'd started to think I made that part up.",
     image: assets.ruefulRain,
     keys: [],
-    nextPages: [2011],
+    nextPages: [2033],
   };
+
+  scenes[2033] = {
+    text: "Everybody else already got their say.",
+    image: assets.assuredRain,
+    keys: [],
+    nextPages: [2034],
+  };
+
+  scenes[2034] = {
+    text: "They don't get the rest of my life, too.",
+    image: assets.confidentRain,
+    keys: [],
+    nextPages: [2035],
+  };
+
+  scenes[2035] = {
+    text: "That's my shell, and I'm gonna go put it back on right now—",
+    image: assets.confidentRain,
+    keys: [],
+    nextPages: [2036],
+  };
+
+  scenes[2036] = {
+    text: "...Oh, yeah. The birds.",
+    image: assets.shyRain,
+    keys: [],
+    nextPages: [2037],
+  };
+
+  scenes[2037] = {
+    text: "After the eggs hatch, then.",
+    image: assets.smileRain,
+    keys: [],
+    nextPages: [2013],
+  };
+
+  // scenes[2005] = {
+  //   text: "You know…",
+  //   image: assets.contemplativeRain,
+  //   keys: [],
+  //   nextPages: [2006],
+  // };
+
+  // scenes[2006] = {
+  //   text: "I was real happy when I was a snail. For a long time.",
+  //   image: assets.wistfulRain,
+  //   keys: [],
+  //   nextPages: [2007],
+  // };
+
+  // scenes[2007] = {
+  //   text: "If things were different, maybe I would've never taken the shell off. Maybe it never would've gotten heavy.\n",
+  //   image: assets.ruefulRain,
+  //   keys: [],
+  //   nextPages: [2011],
+  // };
 
   // scenes[2021] = {
   //   text: "But after a while, it became something less... me.",
@@ -1636,47 +1748,82 @@ function setupScenes() {
   //   nextPages: [2011],
   // };
 
-  scenes[2011] = {
-    text: "It was lovely at first. I didn't wanna take it off.",
-    image: assets.wistfulRain,
-    keys: [],
-    nextPages: [2012],
-  };
+  // scenes[2011] = {
+  //   text: "It was lovely at first. I didn't wanna take it off.",
+  //   image: assets.wistfulRain,
+  //   keys: [],
+  //   nextPages: [2012],
+  // };
 
-  scenes[2012] = {
-    text: "It wasn't a performance, or a costume, it just wasn't totally mine anymore.\n[1] You think you'll ever put it back on?\n[2] Would a different one be a better fit?",
-    image: assets.assuredRain,
-    keys: ["1", "2"],
-    nextPages: [2020, 2020],
-  };
+  // scenes[2012] = {
+  //   text: "It wasn't a performance, or a costume, it just wasn't totally mine anymore.\n[1] You think you'll ever put it back on?\n[2] Would a different one be a better fit?",
+  //   image: assets.assuredRain,
+  //   keys: ["1", "2"],
+  //   nextPages: [2020, 2023],
+  // };
 
-  scenes[2020] = {
-    text: "Maybe! If it feels right. I've been pulled in so many different directions.",
-    image: assets.shyRain,
-    keys: [],
-    nextPages: [2022],
-  };
+  // scenes[2020] = {
+  //   text: "Maybe! If it feels right. I've been pulled in so many different directions.",
+  //   image: assets.shyRain,
+  //   keys: [],
+  //   nextPages: [2022],
+  // };
 
-  scenes[2022] = {
-    text: "Taking it off... felt like the only survivable option at the time. I'm not sure if it was a free choice.\n",
-    image: assets.ruefulRain,
-    keys: [],
-    nextPages: [2018],
-  };
+  // scenes[2023] = {
+  //   text: "I dunno about different. But a shell oughta fit around you, y'know? You shouldn't have to squeeze.\n",
+  //   image: assets.shyRain,
+  //   keys: [],
+  //   nextPages: [2024],
+  // };
 
-  scenes[2018] = {
-    text: "And I haven't heard my own voice in so long...",
-    image: assets.wistfulRain,
-    keys: [],
-    nextPages: [2019],
-  };
+  // scenes[2024] = {
+  //   text: "It's supposed to be a home. Just ask the birds living in mine.",
+  //   image: assets.peacefulRain,
+  //   keys: [],
+  //   nextPages: [2022],
+  // };
 
-  scenes[2019] = {
-    text: "Wanna make sure the choice would actually stay mine this time, is all.",
-    image: assets.assuredRain,
-    keys: [],
-    nextPages: [2013],
-  };
+  // scenes[2022] = {
+  //   text: "Taking it off... felt like the only survivable option at the time. I'm not sure if it was a free choice.\n",
+  //   image: assets.ruefulRain,
+  //   keys: [],
+  //   nextPages: [2018],
+  // };
+
+  // scenes[2018] = {
+  //   text: "And I haven't heard my own voice in so long...",
+  //   image: assets.wistfulRain,
+  //   keys: [],
+  //   nextPages: [2019],
+  // };
+
+  // scenes[2019] = {
+  //   text: "Wanna make sure the choice would actually stay mine this time, is all.",
+  //   image: assets.assuredRain,
+  //   keys: [],
+  //   nextPages: [2026],
+  // };
+
+  // scenes[2026] = {
+  //   text: "But the wanting part? That was always mine. I'm done being embarrassed.",
+  //   image: assets.confidentRain,
+  //   keys: [],
+  //   nextPages: [2028],
+  // };
+
+  // scenes[2028] = {
+  //   text: "Might be about time I started tending that corner of the garden, too.",
+  //   image: assets.warmRain,
+  //   keys: [],
+  //   nextPages: [2027],
+  // };
+
+  // scenes[2027] = {
+  //   text: "I've told this story a bunch of ways. First time it's ever sounded like me.",
+  //   image: assets.smileRain,
+  //   keys: [],
+  //   nextPages: [2013],
+  // };
 
   scenes[2013] = {
     text: "[PLAYER_NAME], thanks for hearing me out. It felt good to get that off my chest.",

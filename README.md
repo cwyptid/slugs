@@ -9,6 +9,6 @@
 _/_____________/
 ```
 
-<p>A short game about snai- oh, wait...slugs? Slime Tony doesn't have their shell on...</p>
+<p>A short game about snai- oh, wait...slugs? Slime Tony doesn't have his shell on...</p>
   
 <p>It seems you two have some catching up to do! Couldn't hurt to water some plants while you're at it.</p>

@@ -4,7 +4,7 @@
 // ========================
 // DEBUG FLAGS
 const DEBUG_MODE = false;
-const DEBUG_CUTSCENE = false;
+const DEBUG_CUTSCENE = true;
 const DEBUG_ENDING = false;
 // ========================
 
@@ -199,8 +199,14 @@ const rainFlavor = {
   tomatoes: "These sure are sturdy.",
   seedling: "Hopefully the rain helps...",
   emptyplot: "Whole lotta wet potential.",
-  shell: "The birds inside are sleeping soundly.",
 };
+
+const rainShellFlavor = [
+  "The birds inside are sleeping soundly.",
+  "Roomier than you remember.",
+  "Tony keeps glancing over at it.",
+];
+let rainShellClicks = 0;
 
 // Performance optimization: cache plant lookups (used in getPlantsForSection)
 let cachedCurrentSectionPlants = []; // Cache plants for current section (avoid multiple calls per frame)
@@ -409,6 +415,7 @@ function resetGame() {
   isRaining = false;
   rainParticles = [];
   showESCOverlay = false;
+  rainShellClicks = 0;
 
   // Reset typewriter
   resetTypewriter();

@@ -380,7 +380,7 @@ function mousePressed() {
       }
     }
 
-    // Check if clicked on Tony to start sequence (ONLY in section 1 where she's drawn)
+    // Check if clicked on Tony to start sequence (ONLY in section 1 where he's drawn)
     if (introPhase === "none" && !introStarted && currentSection === 1) {
       // Check if click is on Tony (rough hitbox based on sprite bounds)
       // Tony is positioned at tonyX, tonyY with scale 0.6
@@ -652,7 +652,8 @@ function mousePressed() {
         mouseY > area.y &&
         mouseY < area.y + area.height
       ) {
-        flavorText = rainFlavor[area.id];
+        flavorText =
+          rainShellFlavor[rainShellClicks++ % rainShellFlavor.length];
         flavorTextTimer = millis() + FLAVOR_TEXT_DURATION;
         return false;
       }
