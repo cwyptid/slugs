@@ -1264,7 +1264,7 @@ function setupScenes() {
   };
 
   scenes[1123] = {
-    text: "'You're a slug in a shell. You really thought you could be a snail?'",
+    text: "'You're a slug in a shell. You really thought that would make you a snail?'",
     cutsceneSprite: assets.cutsceneCallback2,
     keys: [],
     nextPages: [1124],
@@ -1596,7 +1596,7 @@ function setupScenes() {
   };
 
   scenes[1613] = {
-    text: "Because then, maybe I could find my answer, too.",
+    text: "Because then, maybe I can find my answer, too.",
     cutsceneSprite: assets.cutsceneRainfall,
     keys: [],
     nextPages: [],
