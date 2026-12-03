@@ -1694,7 +1694,7 @@ function setupScenes() {
 
   scenes[2037] = {
     text: "After the eggs hatch, then.",
-    image: assets.smileRain,
+    image: assets.happyRain,
     keys: [],
     nextPages: [2013],
   };

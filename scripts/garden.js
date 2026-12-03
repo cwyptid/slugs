@@ -83,6 +83,14 @@ function drawRainParticles() {
 }
 
 // ========================
+// IMAGE ALPHA
+// ========================
+
+function setImageAlpha(alpha) {
+  drawingContext.globalAlpha = constrain(alpha, 0, 255) / 255;
+}
+
+// ========================
 // NAVIGATION ARROWS
 // ========================
 
@@ -286,7 +294,7 @@ function drawGardenMode(currentTime) {
       }
 
       push();
-      tint(255, tonyAlpha);
+      setImageAlpha(tonyAlpha);
 
       // Flip horizontally in section 2
       if (currentSection === 2) {
@@ -329,7 +337,7 @@ function drawGardenMode(currentTime) {
     }
 
     push();
-    tint(255, arrowAlpha);
+    setImageAlpha(arrowAlpha);
     image(
       isRaining && gardenAssets.arrowLeftRain
         ? gardenAssets.arrowLeftRain
@@ -359,7 +367,7 @@ function drawGardenMode(currentTime) {
     }
 
     push();
-    tint(255, arrowAlpha);
+    setImageAlpha(arrowAlpha);
     image(
       isRaining && gardenAssets.arrowRightRain
         ? gardenAssets.arrowRightRain
@@ -390,7 +398,7 @@ function drawGardenMode(currentTime) {
           ? assets.nameBoxRainImage
           : assets.nameBoxImage;
       push();
-      tint(255, alpha * 255);
+      setImageAlpha(alpha * 255);
       image(activeNameBox, tbX, tbY, tbW, tbH);
       pop();
       push();

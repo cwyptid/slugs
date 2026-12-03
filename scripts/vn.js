@@ -208,7 +208,7 @@ function drawVNMode(currentTime) {
     }
 
     push();
-    tint(255, tonyAlpha);
+    setImageAlpha(tonyAlpha);
 
     // Flip horizontally in section 2
     if (currentSection === 2) {
@@ -264,7 +264,7 @@ function drawVNMode(currentTime) {
   let tonyFrame = portraitSprite.getCurrentFrame();
 
   push();
-  tint(255, portraitAlpha);
+  setImageAlpha(portraitAlpha);
   if (tonyFrame) {
     image(tonyFrame, portraitX, portraitY, portraitWidth, portraitHeight);
   }
@@ -292,7 +292,7 @@ function drawVNMode(currentTime) {
   }
 
   push();
-  tint(255, textboxAlpha);
+  setImageAlpha(textboxAlpha);
   image(textboxImg, dialogX, dialogY, textboxWidth, textboxHeight);
   pop();
 
@@ -428,10 +428,7 @@ function drawCutsceneMode(currentTime) {
       let tbH = tbImg.height * canvasScale;
       let tbX = (width - tbW) / 2;
       let tbY = height - tbH - 20 * canvasScale;
-      push();
-      tint(255, 255);
       image(tbImg, tbX, tbY, tbW, tbH);
-      pop();
     }
 
     // Draw fade-in overlay on top of intro frames (and textbox)
@@ -474,7 +471,7 @@ function drawCutsceneMode(currentTime) {
       : 255;
 
   push();
-  tint(255, textboxAlpha);
+  setImageAlpha(textboxAlpha);
   image(textboxImg, dialogX, dialogY, textboxWidth, textboxHeight);
   pop();
 
